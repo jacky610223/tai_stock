@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+requests
+yfinance
+pandas
+sqlalchemy
+alembic
+psycopg2-binary

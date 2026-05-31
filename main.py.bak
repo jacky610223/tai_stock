@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+簡單的台股爬蟲與 FastAPI 範例
+
+- GET /index         -> 取得大盤指數 (使用 Yahoo 或 yfinance)
+#!/usr/bin/env python3
+# Tiny runner for the reorganized backend package.
+if __name__ == "__main__":
+    import uvicorn
+
+    # Run the FastAPI app defined in backend.main
+    uvicorn.run("backend.main:app", host="127.0.0.1", port=8000, reload=True)
+    import uvicorn
+
+    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)
