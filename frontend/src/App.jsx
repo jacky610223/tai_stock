@@ -2,10 +2,16 @@ import React, { useState, useEffect } from 'react'
 import Sidebar from './components/Sidebar'
 import StockList from './components/StockList'
 import AddStockForm from './components/AddStockForm'
+import StockPage from './components/StockPage'
 
 const BACKEND = import.meta.env.VITE_API_BASE || 'http://127.0.0.1:8000'
 
 export default function App() {
+  // simple client-side routing: /stock/:symbol -> StockPage
+  const pathname = typeof window !== 'undefined' ? window.location.pathname : '/'
+  if (pathname.startsWith('/stock/')) {
+    return <StockPage />
+  }
   const [stocks, setStocks] = useState([])
   const [loading, setLoading] = useState(false)
 

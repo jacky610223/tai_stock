@@ -21,7 +21,7 @@ export default function StockList({ stocks = [], loading = false, onDelete }) {
         </thead>
         <tbody>
           {loading && stocks.length === 0 && (
-            <tr><td colSpan={10}>Loading...</td></tr>
+            <tr><td colSpan={11}>Loading...</td></tr>
           )}
           {stocks.map((s, i) => {
             const name = s.name ?? s.shortName ?? s.longName ?? '-'
@@ -37,7 +37,9 @@ export default function StockList({ stocks = [], loading = false, onDelete }) {
               <tr key={s.symbol}>
                 <td>#{14243 + i}</td>
                 <td className="symbol">{s.symbol}</td>
-                <td>{name}</td>
+                <td>
+                  <a href={`/stock/${encodeURIComponent(s.symbol)}`}>{name}</a>
+                </td>
                 <td>{price}</td>
                 <td>{open}</td>
                 <td>{high}</td>

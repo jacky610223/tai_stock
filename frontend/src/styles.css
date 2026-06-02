@@ -27,6 +27,7 @@ body{background:var(--page-bg);color:#0f1724}
 .stock-table th{text-align:left;padding:12px 10px;font-size:13px;color:var(--muted);border-bottom:1px solid #eef2f6}
 .stock-table td{padding:12px 10px;border-bottom:1px solid #f3f5f7}
 .symbol{font-weight:600}
+.stock-table a{ text-decoration: none; color: inherit }
 .badge{display:inline-block;padding:4px 8px;border-radius:999px;font-size:12px}
 .badge.major{background:#fee2e2;color:#b91c1c}
 .badge.open{background:#ecfdf5;color:#065f46}
